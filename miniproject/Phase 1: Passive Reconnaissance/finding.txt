@@ -1,0 +1,42 @@
+3 subdomain names seen in certificates
+issues.nmap.org
+nmap.org
+svn.nmap.org
+www.nmap.org
+
+Four Facts About nmap.org and Potential Attacker Misuse
+1. Domain Registration Information: WHOIS records provide information about nmap.org, including its domain registrar, creation date, expiry date, and name servers.
+Attacker misuse: An attacker could use these details to understand domain ownership, study registration history, and create similar-looking domains for phishing or impersonation.
+
+2. DNS A Record and IP Address: The DNS A record identifies the IPv4 address associated with nmap.org, showing how the domain resolves on the internet.
+Attacker misuse: An attacker could use the IP address to identify the publicly associated hosting infrastructure and gather information for further reconnaissance.
+
+3. MX and TXT Records: MX records identify the domain's mail servers, while TXT records may reveal email security configurations such as SPF, DKIM, and DMARC.
+Attacker misuse: An attacker could study these records to understand email security and prepare targeted phishing or email spoofing attempts.
+
+4. Subdomains from crt.sh: Certificate Transparency records reveal subdomains that have appeared in SSL/TLS certificates associated with nmap.org.
+Attacker misuse: An attacker could use discovered subdomains to understand the organization's digital footprint and identify additional assets for further reconnaissance.
+
+code of DNS records
+50.116.1.184
+5 ALT1.ASPMX.L.GOOGLE.COM.
+5 ALT2.ASPMX.L.GOOGLE.COM.
+10 ASPMX2.GOOGLEMAIL.COM.
+10 ASPMX3.GOOGLEMAIL.COM.
+1 ASPMX.L.GOOGLE.COM.
+ns2.linode.com.
+ns3.linode.com.
+ns1.linode.com.
+ns5.linode.com.
+ns4.linode.com.
+"google-site-verification=SrtYpJGxZzMTcczZG44XtLVK-sEPit9bputDjWc0lF4"
+"v=spf1 a mx ptr ip4:50.116.1.184 ip6:2600:3c01::f03c:91ff:fe98:ff4e ip6:2600:3c01:e000:3e6::6d4e:7061 include:_spf.google.com ~all"
+Server:         192.168.29.1
+Address:        192.168.29.1#53
+
+Non-authoritative answer:
+Name:   nmap.org
+Address: 50.116.1.184
+Name:   nmap.org
+Address: 2600:3c01:e000:3e6::6d4e:7061
+
